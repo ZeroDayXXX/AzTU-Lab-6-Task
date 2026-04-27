@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Məhsul Cədvəli</title>
+    <style>
+        /* Cədvəlin ümumi görünüşü */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: Arial, sans-serif;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Başlıq rəngi */
+        th {
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        /* Zebra effekti (cüt cərgələr boz rəngdə) */
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        /* Badge üslubları */
+        .badge {
+            padding: 5px 10px;
+            border-radius: 12px;
+            color: white;
+            font-size: 12px;
+            display: inline-block;
+        }
+        .movcud { background-color: #27ae60; }
+        .bitib { background-color: #e74c3c; }
+    </style>
+</head>
+<body>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Məhsul adı</th>
+                <th>Kateqoriya</th>
+                <th>Qiymət</th>
+                <th>Stok</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Laptop</td>
+                <td>Elektronika</td>
+                <td>1200 AZN</td>
+                <td>5</td>
+                <td><span class="badge movcud">Mövcud</span></td>
+            </tr>
+            <tr>
+                <td>Qələm</td>
+                <td>Dəftərxana</td>
+                <td>1 AZN</td>
+                <td>0</td>
+                <td><span class="badge bitib">Bitib</span></td>
+            </tr>
+            <tr>
+                <td>Stol</td>
+                <td>Mebel</td>
+                <td>150 AZN</td>
+                <td>2</td>
+                <td><span class="badge movcud">Mövcud</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
